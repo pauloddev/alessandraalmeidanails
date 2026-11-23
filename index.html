@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alessandra Almeida Nails</title>
+<meta name="description" content="Alongamento em gel, esmaltação em gel, blindagem e plástica nos pés. Agende seu horário.">
+<meta name="theme-color" content="#f4efe6">
+<link rel="icon" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alessandra Almeida Nails">
+<meta property="og:description" content="Alongamento em gel, esmaltação em gel, blindagem e plástica nos pés. Agende seu horário.">
+<meta property="og:image" content="https://raw.githubusercontent.com/pauloddev/alessandraalmeidanails/main/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/pauloddev/alessandraalmeidanails/main/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Roffelia';src:url(Roffelia.otf) format('opentype');font-display:swap}
+:root{--g:#9c6f10;--gd:#6f4c08;--gl:#d9b04a;--ink:#5b3f07}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{background:#f4efe6}
+body{min-height:100vh;font-family:'Poppins',sans-serif;color:var(--ink);display:flex;justify-content:center;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:-1;background:linear-gradient(rgba(255,255,255,.5),rgba(255,255,255,.5)),url(marmore.jpg) center/cover no-repeat,#f4efe6}
+.wrap{width:100%;max-width:460px;padding:max(24px,env(safe-area-inset-top)) 22px max(30px,env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;text-align:center}
+h1,h2,h3,.label,.cta,.link,.card b{font-weight:400;text-transform:uppercase}
+.gold{background:linear-gradient(135deg,#7a5509,#b8891f 40%,#8a6212 70%,#a87a16);-webkit-background-clip:text;background-clip:text;color:transparent}
+.photo{width:100%;border-radius:26px;overflow:hidden;border:3px solid var(--gl);box-shadow:0 18px 36px rgba(111,76,8,.28);opacity:0;animation:rise .9s .05s forwards}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+h1{font-family:'Roffelia','Poppins',cursive;text-transform:none;margin-top:22px;font-size:clamp(26px,8.2vw,36px);line-height:1.1;letter-spacing:1px;white-space:nowrap;font-weight:400;opacity:0;animation:rise .9s .2s forwards}
+h1 span{display:block}h1 span+span{margin-top:2px}
+.tag{margin-top:16px;font-size:13px;line-height:1.8;font-weight:300;letter-spacing:.6px;color:var(--gd);opacity:0;animation:rise .9s .3s forwards}
+.cta,.link{width:100%;height:60px;border-radius:16px;display:flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;font-size:14px;font-weight:500;letter-spacing:4px;transition:transform .3s,box-shadow .3s}
+.cta{margin-top:22px;color:#2f2003;background:linear-gradient(135deg,#a77b1a,#e6c35f 50%,#b88a22);box-shadow:0 14px 28px rgba(111,76,8,.35),inset 0 -3px 0 rgba(0,0,0,.1);position:relative;overflow:hidden;isolation:isolate;opacity:0;animation:rise .8s .4s forwards}
+.cta svg{width:22px;height:22px;fill:none;stroke:#2f2003;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.cta::after{content:"";position:absolute;top:0;left:-70%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:sweep 5s 1.8s infinite}
+@keyframes sweep{to{left:140%}}
+.link{margin-top:12px;height:56px;letter-spacing:2px;font-size:13px;color:var(--gd);background:rgba(255,255,255,.7);border:2px solid var(--g);box-shadow:0 10px 22px rgba(111,76,8,.15);opacity:0;animation:rise .8s .46s forwards}
+.link svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.label{margin:40px 0 18px;width:100%;display:flex;align-items:center;gap:12px;font-size:14px;font-weight:500;letter-spacing:6px;color:var(--g)}
+.label::before,.label::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--g))}
+.label::after{background:linear-gradient(270deg,transparent,var(--g))}
+.grid{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;min-height:132px;padding:20px 10px 14px;border-radius:18px;text-decoration:none;background:rgba(255,255,255,.72);border:2px solid var(--gl);color:var(--gd);box-shadow:0 12px 24px rgba(111,76,8,.16);transition:transform .3s}
+.card svg{width:28px;height:28px;fill:none;stroke:var(--g);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.card b{font-size:13px;font-weight:500;letter-spacing:2px;line-height:1.3;color:var(--g)}
+.card span{font-size:12px;line-height:1.4;font-weight:300}
+.carousel{width:100%;display:grid;grid-template-columns:40px 1fr 40px;gap:8px;align-items:center}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;border-radius:20px;border:3px solid var(--gl);box-shadow:0 18px 36px rgba(111,76,8,.28);scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0;background:#e9e1d2}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;aspect-ratio:9/16;background:#e9e1d2}
+.slide video{display:block;width:100%;height:100%;object-fit:cover}
+.arrow{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--g);cursor:pointer;background:rgba(255,255,255,.85);display:grid;place-items:center;transition:background .3s,transform .3s}
+.arrow svg{width:18px;height:18px;fill:none;stroke:var(--g);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.arrow:active{transform:scale(.92)}
+.dots{margin-top:16px;display:flex;justify-content:center;gap:8px}
+.dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:rgba(156,111,16,.3);cursor:pointer;transition:all .3s}
+.dots button.on{background:var(--g);width:24px;border-radius:99px}
+.detail{width:100%;border-radius:22px;overflow:hidden;border:3px solid var(--gl);box-shadow:0 18px 36px rgba(111,76,8,.28)}
+.detail img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.about{margin-top:18px;width:100%;background:rgba(255,255,255,.72);border-radius:22px;padding:22px 20px;border:2px solid var(--gl)}
+.about p{font-size:14px;font-weight:300;line-height:1.7;color:var(--gd)}
+.foot{margin-top:28px;font-size:12px;letter-spacing:1.5px;color:var(--g);font-weight:300}
+@media (hover:hover){.cta:hover,.card:hover,.link:hover{transform:translateY(-3px)}.arrow:hover{background:var(--gl)}}
+.cta:active,.link:active,.card:active{transform:scale(.98)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gd);outline-offset:3px}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important}.track{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<main class="wrap">
+  <div class="photo"><img src="alessandra.jpg" alt="Alessandra Almeida, nail designer" width="900" height="1125"></div>
+  <h1 class="gold"><span>Alessandra Almeida</span><span>Nails</span></h1>
+  <p class="tag">Alongamento em Gel · Esmaltação em Gel<br>Blindagem · Plástica nos Pés</p>
+
+  <a class="cta" target="_blank" rel="noopener" href="https://wa.me/5564992571433?text=Ol%C3%A1%2C%20vim%20pelo%20link%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!">
+    <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>
+    Agendamento
+  </a>
+  <a class="link" target="_blank" rel="noopener" href="https://www.instagram.com/alessandraalmeidanails">
+    <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg>
+    @alessandraalmeidanails
+  </a>
+
+  <p class="label">Serviços</p>
+  <div class="grid">
+    <a class="card" target="_blank" rel="noopener" href="https://wa.me/5564992571433?text=Ol%C3%A1%2C%20vim%20pelo%20link%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!"><svg viewBox="0 0 24 24"><path d="M12 3c2.500 3 3.500 6 3.500 9a3.500 3.500 0 01-7 0c0-3 1-6 3.500-9z"/><path d="M12 15v6"/></svg><b>Alongamento em Gel</b><span>Unhas longas e naturais</span></a>
+    <a class="card" target="_blank" rel="noopener" href="https://wa.me/5564992571433?text=Ol%C3%A1%2C%20vim%20pelo%20link%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!"><svg viewBox="0 0 24 24"><path d="M12 3l2.200 5.800L20 11l-5.800 2.200L12 19l-2.200-5.800L4 11l5.800-2.200z"/></svg><b>Esmaltação em Gel</b><span>Brilho e cor duradouros</span></a>
+    <a class="card" target="_blank" rel="noopener" href="https://wa.me/5564992571433?text=Ol%C3%A1%2C%20vim%20pelo%20link%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8.500-7 10-4-1.500-7-5-7-10V6z"/></svg><b>Blindagem</b><span>Unhas fortes e protegidas</span></a>
+    <a class="card" target="_blank" rel="noopener" href="https://wa.me/5564992571433?text=Ol%C3%A1%2C%20vim%20pelo%20link%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.400-7-10a4 4 0 017-2.600A4 4 0 0119 11c0 5.600-7 10-7 10z"/></svg><b>Plástica nos Pés</b><span>Pés macios e renovados</span></a>
+  </div>
+
+  <p class="label">Trabalhos</p>
+  <div class="carousel">
+    <button class="arrow" id="prev" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="track" id="track">
+      <div class="slide"><video src="v1.mp4" poster="v1.jpg" muted loop playsinline preload="metadata"></video></div>
+      <div class="slide"><video data-src="v2.mp4" poster="v2.jpg" muted loop playsinline preload="none"></video></div>
+      <div class="slide"><video data-src="v3.mp4" poster="v3.jpg" muted loop playsinline preload="none"></video></div>
+      <div class="slide"><video data-src="v4.mp4" poster="v4.jpg" muted loop playsinline preload="none"></video></div>
+      <div class="slide"><video data-src="v5.mp4" poster="v5.jpg" muted loop playsinline preload="none"></video></div>
+      <div class="slide"><video data-src="v6.mp4" poster="v6.jpg" muted loop playsinline preload="none"></video></div>
+    </div>
+    <button class="arrow" id="next" aria-label="Próximo"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <div class="dots" id="dots"></div>
+
+  <p class="label">Detalhes</p>
+  <div class="detail"><img src="unhas.jpg" alt="Unhas em gel com folhas de ouro" width="900" height="1125" loading="lazy"></div>
+  <div class="about"><p>Alongamento, esmaltação em gel, blindagem e plástica nos pés com cuidado em cada detalhe. Agende seu horário.</p></div>
+  <a class="cta" style="opacity:1;animation:none" target="_blank" rel="noopener" href="https://wa.me/5564992571433?text=Ol%C3%A1%2C%20vim%20pelo%20link%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!">Quero agendar</a>
+  <p class="foot">© Alessandra Almeida Nails</p>
+</main>
+<script>
+(()=>{const t=document.getElementById('track'),s=[...t.children],d=document.getElementById('dots'),vs=s.map(x=>x.querySelector('video'));
+s.forEach((_,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','Item '+(i+1));b.onclick=()=>go(i);d.appendChild(b)});
+const ds=[...d.children];let c=-1;
+const go=i=>{i=(i+s.length)%s.length;t.scrollTo({left:i*t.clientWidth,behavior:'smooth'})};
+const load=v=>{if(v&&v.dataset.src&&!v.src){v.preload='auto';v.src=v.dataset.src}};
+const show=i=>{if(i===c)return;c=i;ds.forEach((x,k)=>x.classList.toggle('on',k===i));
+ vs.forEach((v,k)=>{if(!v)return;if(k===i){load(v);const p=v.play();if(p&&p.catch)p.catch(()=>{})}else{v.pause()}});
+ load(vs[(i+1)%vs.length])};
+document.getElementById('prev').onclick=()=>go(c-1);document.getElementById('next').onclick=()=>go(c+1);
+t.addEventListener('scroll',()=>{clearTimeout(t._s);t._s=setTimeout(()=>show(Math.round(t.scrollLeft/t.clientWidth)),80)},{passive:true});
+addEventListener('resize',()=>t.scrollTo({left:Math.max(c,0)*t.clientWidth,behavior:'auto'}));
+show(0)})();
+</script>
+</body>
+</html>
